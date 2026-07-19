@@ -24,7 +24,7 @@ const PORTFOLIO = {
 
   keyStats: [
     { value: "6+", label: "years experience" },
-    { value: "100K+", label: "entities resolved" },
+    { value: "70+", label: "production pipelines" },
     { value: "150+", label: "KPI models" },
     { value: "600+", label: "vessel fleet" },
     { value: "99.9%", label: "pipeline reliability" },
