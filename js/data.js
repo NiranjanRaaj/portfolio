@@ -16,8 +16,7 @@ const PORTFOLIO = {
   summary:
     "Senior Data Engineer with 6 years architecting end-to-end data platforms on Azure, " +
     "Databricks, and Snowflake. Designed a LangGraph multi-agent pipeline resolving corporate " +
-    "ownership relationships across 100K+ marine entities using Azure OpenAI — progressed from " +
-    "POC to production in 6 weeks and recognised by senior leadership. Built 150+ KPI models " +
+    "ownership relationships across 100K+ marine entities using Azure OpenAI. Built 150+ KPI models " +
     "driving real-time vessel performance analytics across a 600+ ship global fleet, and " +
     "delivered a Kafka streaming platform with sub-second ingestion latency. Passionate about " +
     "lakehouse architecture, AI-augmented data workflows, and building pipelines that directly " +
@@ -98,7 +97,7 @@ const PORTFOLIO = {
           activityType: "AI Agent Pipeline",
           tech: ["LangGraph", "Azure OpenAI", "Databricks", "Selenium", "Streamlit"],
           bullets: [
-            "Architected a LangGraph multi-agent pipeline on Databricks to resolve corporate ownership across 100K+ IHS marine entities — combining web search and Azure OpenAI for entity enrichment; progressed from POC to production in 6 weeks with senior leadership recognition.",
+            "Architected a LangGraph multi-agent pipeline on Databricks to resolve corporate ownership across 100K+ IHS marine entities — combining web search and Azure OpenAI for entity enrichment.",
             "Built a large-scale Selenium scraper extracting world ship data across 137K+ IMO numbers and 14 endpoints, with session management, login-retry logic, and concurrency controls on Databricks — structured into Delta tables for analytical use.",
             "Developed a Streamlit application surfacing enriched vessel intelligence to the business development and strategy team, enabling self-serve competitive analysis and reducing ad-hoc data requests.",
           ],
@@ -118,9 +117,9 @@ const PORTFOLIO = {
 
   achievements: [
     {
-      metric: "6 weeks",
+      metric: "100K+",
       title: "LangGraph entity resolution",
-      detail: "Architected and shipped a multi-agent AI pipeline resolving ownership across 100K+ marine companies — POC to production in 6 weeks; recognised by senior leadership.",
+      detail: "Architected and shipped a multi-agent AI pipeline resolving corporate ownership across 100K+ marine companies using Azure OpenAI.",
     },
     {
       metric: "70%",
