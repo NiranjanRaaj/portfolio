@@ -10,7 +10,7 @@ const PORTFOLIO = {
     location: "Chennai, Tamil Nadu, India",
     phone: "+91 91599 37567",
     email: "niranjanraaj.n.s@gmail.com",
-    linkedin: "https://www.linkedin.com/in/", // TODO: replace with full LinkedIn URL
+    linkedin: "https://www.linkedin.com/in/niranjan-raaj",
   },
 
   summary:
