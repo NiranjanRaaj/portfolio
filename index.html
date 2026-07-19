@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niranjan Raaj N S — Senior Data Engineer</title>
+  <meta name="description" content="Portfolio of Niranjan Raaj N S — Senior Data Engineer specialising in Azure, Databricks, and Snowflake. Explore an interactive data-platform themed portfolio." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= Workspace top bar ================= -->
+  <header class="workspace-bar">
+    <div class="workspace-left">
+      <span class="workspace-logo">◢◤</span>
+      <span class="workspace-name">niranjan-raaj-portfolio</span>
+      <span class="cluster-status"><span class="status-dot"></span>Running</span>
+    </div>
+    <nav class="workspace-nav">
+      <a href="#notebook">Notebook</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#sql">SQL</a>
+      <a href="#medallion">Lakehouse</a>
+      <a href="#contact">Connect</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= 1. Databricks notebook hero ================= -->
+    <section id="notebook" class="section section-notebook">
+      <div class="notebook-window">
+        <div class="notebook-header">
+          <div class="notebook-title">
+            <span class="nb-icon">📓</span>
+            <span class="nb-name">about_niranjan.ipynb</span>
+          </div>
+          <div class="notebook-cluster">
+            <span class="status-dot"></span>
+            <span>senior-data-engineer&nbsp;(6&nbsp;yrs)</span>
+            <button id="run-all-btn" class="btn-run-all" title="Replay the notebook">▶ Run all</button>
+          </div>
+        </div>
+        <div id="notebook-cells" class="notebook-cells">
+          <!-- cells injected by notebook.js -->
+        </div>
+      </div>
+      <div class="scroll-hint">▼ scroll to explore the pipeline</div>
+    </section>
+
+    <!-- ================= 2. ADF pipeline experience ================= -->
+    <section id="pipeline" class="section section-pipeline">
+      <div class="section-heading">
+        <span class="section-kicker">Azure Data Factory</span>
+        <h2>pl_career_journey</h2>
+        <p class="section-sub">Work experience, authored as a pipeline. Click any activity to inspect it.</p>
+      </div>
+
+      <div class="adf-toolbar">
+        <span class="adf-tool adf-validate">✓ Validate</span>
+        <span class="adf-tool" id="adf-debug">▷ Debug</span>
+        <span class="adf-tool">⇪ Publish all</span>
+        <span class="adf-run-status" id="adf-run-status"></span>
+      </div>
+
+      <div class="pipeline-scroll">
+        <div id="pipeline-canvas" class="pipeline-canvas">
+          <!-- groups + nodes injected by pipeline.js -->
+        </div>
+      </div>
+
+      <div id="pipeline-details" class="pipeline-details">
+        <!-- details pane injected by pipeline.js -->
+      </div>
+    </section>
+
+    <!-- ================= 3. SQL console skills ================= -->
+    <section id="sql" class="section section-sql">
+      <div class="section-heading">
+        <span class="section-kicker">SQL Worksheet</span>
+        <h2>Query my profile</h2>
+        <p class="section-sub">A tiny warehouse of everything I know. Type a query, or click one below.</p>
+      </div>
+
+      <div class="sql-console">
+        <div class="sql-console-header">
+          <span class="sql-dot red"></span><span class="sql-dot yellow"></span><span class="sql-dot green"></span>
+          <span class="sql-ws-name">worksheet — NIRANJAN_DB.PUBLIC</span>
+          <span class="sql-wh">⚗ WH_PORTFOLIO_XS · running</span>
+        </div>
+        <div id="sql-history" class="sql-history">
+          <!-- executed queries + results appear here -->
+        </div>
+        <div class="sql-prompt-row">
+          <span class="sql-prompt-label">SQL&gt;</span>
+          <input id="sql-input" class="sql-input" type="text" autocomplete="off"
+                 spellcheck="false" placeholder="SELECT * FROM skills;" aria-label="SQL query input" />
+        </div>
+        <div class="sql-chips" id="sql-chips">
+          <!-- preset query chips injected by sqlconsole.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. Medallion lakehouse ================= -->
+    <section id="medallion" class="section section-medallion">
+      <div class="section-heading">
+        <span class="section-kicker">Delta Lake · Medallion Architecture</span>
+        <h2>The lakehouse of my career</h2>
+        <p class="section-sub">Raw foundations refined into projects, curated into business value.</p>
+      </div>
+      <div id="medallion-layers" class="medallion-layers">
+        <!-- layers injected by medallion.js -->
+      </div>
+    </section>
+
+    <!-- ================= 5. Footer / contact ================= -->
+    <footer id="contact" class="footer">
+      <div class="footer-status">
+        <span class="footer-check">✓</span>
+        <span class="footer-msg">Pipeline succeeded — let's connect</span>
+      </div>
+      <div class="footer-links" id="footer-links">
+        <!-- contact links injected -->
+      </div>
+      <div class="footer-note">Built with plain HTML/CSS/JS · themed on the tools I use daily</div>
+    </footer>
+
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/notebook.js"></script>
+  <script src="js/pipeline.js"></script>
+  <script src="js/sqlconsole.js"></script>
+  <script src="js/medallion.js"></script>
+</body>
+</html>
